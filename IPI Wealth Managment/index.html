@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+  	================================================== -->
+	<meta charset="utf-8">
+	<title>IPI Wealth Management | Independence Doesn’t Mean Going It Alone</title>
+	<meta name="description" content="IPI Wealth Management connects independent financial professionals with compliance, technology, operations, investment and marketing support.">
+
+	<!-- Mobile Specific Metas
+  	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+  	================================================== -->
+  	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/uikit.min.css" /> 
+	<link rel="stylesheet" href="css/layout.css?v=1" />
+	<link rel="stylesheet" href="css/site.css?v=4" />
+    <script type="text/javascript" src="js/uikit.min.js"></script>
+    <script type="text/javascript" src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=4" defer></script>
+	
+</head>
+<body>
+
+<!-- Header
+==================================================
+     Menu links are in two places: the desktop menu (header-nav) and the
+     mobile menu (#mobile-menu) just below it. Update both when adding a page. -->
+<header class="header uk-section-primary" id="top">
+	<div class="utl uk-visible@m">
+		<div class="uk-container">
+			<div class="utl-row">
+				<div>Check the background of this firm on <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a></div>
+				<ul class="uk-subnav">
+					<!-- TODO: add the real login addresses -->
+					<li><a href="#">Professional Login</a></li>
+					<li><a href="#">Advisor Login</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="uk-container">
+		<div class="header-bar">
+			<a href="index.html" class="header-logo"><img src="images/logo.svg" alt="IPI Wealth Management" class="logo" width="230" height="39" /></a>
+
+			<nav class="header-nav uk-navbar-container uk-navbar-transparent uk-visible@l" uk-navbar="mode: hover; offset: 0; dropbar: false">
+				<div class="uk-navbar-left">
+					<ul class="uk-navbar-nav">
+						<li><a href="index.html#about">About IPI</a></li>
+						<li>
+							<a href="financial-professional-solutions.html">Solutions <span uk-navbar-parent-icon></span></a>
+							<div class="uk-navbar-dropdown">
+								<ul class="uk-nav uk-navbar-dropdown-nav">
+							<li><a href="financial-professional-solutions.html">All Solutions</a></li>
+							<li class="uk-nav-divider"></li>
+							<li><a href="fps-compliance.html">Compliance</a></li>
+							<li><a href="fps-technology.html">Technology</a></li>
+							<li><a href="fps-operational-support.html">Operational Support</a></li>
+							<li><a href="fps-investment.html">Investment Solutions</a></li>
+							<li><a href="fps-marketing.html">Marketing</a></li>
+								</ul>
+							</div>
+						</li>
+						<li><a href="index.html#values">For Clients</a></li>
+						<li><a href="index.html#get-started">For Advisors</a></li>
+						<li><a href="news.html">News &amp; Insights</a></li>
+					</ul>
+				</div>
+			</nav>
+
+			<div class="header-tools">
+				<a href="connect.html" class="uk-button uk-button-contrast alt uk-visible@s">Let's Connect</a>
+				<button class="menu-toggle uk-hidden@l" type="button" uk-toggle="target: #mobile-menu" aria-label="Open menu"><span uk-icon="icon: menu; ratio: 1.2"></span></button>
+			</div>
+		</div>
+	</div>
+</header>
+
+<!-- Mobile menu (shown below 1200px wide) -->
+<div id="mobile-menu" class="mobile-menu" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<a href="index.html"><img src="images/logo.svg" alt="IPI Wealth Management" class="mm-logo" /></a>
+		<ul class="uk-nav uk-nav-default">
+			<li><a href="index.html#about">About IPI</a></li>
+			<li><a href="financial-professional-solutions.html">Solutions</a>
+				<ul class="uk-nav-sub">
+					<li><a href="financial-professional-solutions.html">All Solutions</a></li>
+					<li><a href="fps-compliance.html">Compliance</a></li>
+					<li><a href="fps-technology.html">Technology</a></li>
+					<li><a href="fps-operational-support.html">Operational Support</a></li>
+					<li><a href="fps-investment.html">Investment Solutions</a></li>
+					<li><a href="fps-marketing.html">Marketing</a></li>
+				</ul>
+			</li>
+			<li><a href="index.html#values">For Clients</a></li>
+			<li><a href="index.html#get-started">For Advisors</a></li>
+			<li><a href="news.html">News &amp; Insights</a></li>
+		</ul>
+		<a href="connect.html" class="uk-button uk-button-secondary mm-cta">Let's Connect</a>
+		<div class="mm-utl">
+			Check the background of this firm on <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a>
+			<ul>
+				<li><a href="#">Professional Login</a></li>
+				<li><a href="#">Advisor Login</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+<!-- Hero
+================================================== -->
+<div class="hero uk-clearfix uk-position-relative split split-dirt">
+	<div class="uk-width-2-3 uk-float-right split-media">
+		<div class="uk-position-relative uk-visible-toggle" tabindex="-1" uk-slideshow="ratio: 1116:960; min-height:650px;">
+
+		    <div class="uk-slideshow-items">
+		        <div>
+		            <img src="images/web/hero01.jpg" alt="" uk-cover>
+		        </div>
+		    </div>
+		</div>
+	</div>
+
+	<div class="overlay uk-position-top-left uk-width-2-5 dirt"></div>
+
+	<div class="uk-position-center uk-width-1-1 split-text">
+		<div class="uk-container">
+	    	<div class="uk-width-1-3 split-copy">
+	    		<div class="w600">IPI Investment Solutions</div>
+	        	<h1 class="uk-margin-small">Independence Doesn’t Mean <em>Going It Alone</em></h1>
+	        	<p>The freedom to be independent. With the power of connection. At IPI Wealth Management, we connect financial professionals with holistic support, so that you can thrive and focus on your clients.</p>
+	        	<p><a href="#about" class="uk-button uk-button-primary">Learn More About IPI</a></p>
+	        	<p><a href="connect.html?topic=advisor" class="uk-button uk-button-primary alt">Find an Advisor</a></p>
+	        </div>
+	    </div>
+	</div>
+</div>
+
+
+<!-- Border Lines
+================================================== -->
+<div class="border-lines">
+	<svg class="diagonal-border" viewBox="0 0 500 10" preserveAspectRatio="none">
+	    <defs>
+	    	<pattern id="diagonalPattern" patternUnits="userSpaceOnUse" width="5" height="10" patternTransform="rotate(20)">
+	      		<line x1="0" y1="0" x2="0" y2="10" stroke="#1E294A" stroke-width="1"/>
+	      	</pattern>
+	    </defs>
+	    <rect width="100%" height="10" fill="url(#diagonalPattern)" />
+	</svg>
+</div>
+
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-large uk-section-default" id="about">
+	<div class="uk-container">
+
+		<div class="uk-width-3-4@m">
+			<h2 class="title">Personalized Service <em>For Your Needs.</em></h2>
+			<div class="uk-width-3-4@m">
+				<p>We take the time to learn about you and your business so that we can effectively serve you. Whether you’re just starting as an independent advisor, or looking to grow, our team is equipped to support your business needs.</p>
+			</div>
+		</div>
+
+		<div class="uk-child-width-1-3@m uk-grid-small uk-grid-match uk-margin-large-top" uk-grid>
+			<div>
+				<div class="uk-card uk-card-body uk-card-small">
+					<img src="images/cta01.jpg" alt="" uk-cover />
+					<div class="uk-position-cover uk-overlay-secondary"></div>
+					<div class="uk-position-relative uk-text-contrast">
+						<img src="images/cta-icon01-white.png" width="32" height="32" alt="" />
+
+						<h3 class="uk-margin-small">Establish Your Business<br /><em>with Personalized Support</em></h3>
+						<p class="font8 lh3">We work with independent financial professionals across the country. Whether you know what your next steps are or not, we’ll help you identify which services benefit your business most and help get you set up.</p>
+					</div>
+				</div>
+			</div>
+
+			<div>
+				<div class="uk-card uk-card-body uk-card-small">
+					<img src="images/cta02.jpg" alt="" uk-cover />
+					<div class="uk-position-cover uk-overlay-secondary"></div>
+					<div class="uk-position-relative uk-text-contrast">
+						<img src="images/cta-icon02-white.png" width="32" height="32" alt="" />
+						
+						<h3 class="uk-margin-small">Grow to your Potential<br /><em>with Scalable Services</em></h3>
+						<p class="font8 lh3">For over XX years, we’ve supported independent financial professionals in taking their business to the next level. We can help you refine your marketing, elevate the level of market research you have access to, and even train your team to utilize more efficient technology solutions.</p>
+					</div>
+				</div>
+			</div>
+		
+			<div>
+				<div class="uk-card uk-card-body uk-card-small">
+					<img src="images/cta03.jpg" alt="" uk-cover />
+					<div class="uk-position-cover uk-overlay-secondary"></div>
+					<div class="uk-position-relative uk-text-contrast">
+						<img src="images/cta-icon03-white.png" width="32" height="32" alt="" />
+						
+						<h3 class="uk-margin-small">Strengthen Client Relationships<br /><em>with Streamlined Operations</em></h3>
+						<p class="font8 lh3">Remain competitive now and into the future. Our services are designed to help you serve your clients for years to come. From optimizing client reports to developing succession plans, we’ve partnered with financial professionals who aim for lasting success and client satisfaction.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+
+<!-- Section - Split
+================================================== -->
+<div class="uk-clearfix uk-position-relative split split-chambray" id="services">
+	<div class="uk-width-2-3 split-media">
+		<div class="uk-position-relative uk-visible-toggle" tabindex="-1" uk-slideshow="ratio: 1116:822; min-height:550px;">
+
+		    <div class="uk-slideshow-items">
+		        <div>
+		            <img src="images/web/photo01.jpg" alt="" uk-cover>
+		        </div>
+		    </div>
+		</div>
+	</div>
+
+	<div class="overlay uk-position-top-right uk-width-2-5 chambray"></div>
+
+	<div class="uk-position-center uk-width-1-1 split-text">
+		<div class="uk-container">
+
+			<div class="uk-width-1-3 uk-float-right uk-text-contrast split-copy">
+				<h2>Focus On What <em>You Do Best</em></h2>
+				<p>What would it feel like to have a dedicated partner helping your practice? Someone that collaborates with you on compliance, technology, investment and operational solutions?</p>
+				<p><strong>Freedom</strong></p>
+				<p>Our goal is to help you be free to truly own your business.</p>
+				<p><a href="financial-professional-solutions.html" class="uk-button uk-button-contrast alt">Our Services</a></p>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+
+
+<!-- Section - Split
+================================================== -->
+<div class="uk-position-relative uk-clearfix split split-prairie">
+	<div class="uk-width-2-3 uk-float-right split-media">
+		<div class="uk-position-relative uk-visible-toggle" tabindex="-1" uk-slideshow="ratio: 1460:712; min-height:550px;">
+		    <div class="uk-slideshow-items">
+		        <div>
+		            <img src="images/web/bg-home01.jpg" alt="" uk-cover>
+		        </div>
+		    </div>
+		    <div class="uk-position-cover uk-overlay-primary"></div>
+		</div>
+	</div>
+
+	<div class="overlay uk-position-top-left uk-width-2-5 prairie"></div>
+
+
+	<div class="uk-position-center uk-width-1-1 split-text">
+		<div class="uk-container">
+
+			<div uk-grid>
+				<div class="uk-width-2-5@m">
+					<h2 class="title">Your Vision. Our Support. <em>Success Simplified.</em></h2>
+					<p>Effective Solutions For Your Business</p>
+				</div>
+				<div class="uk-width-expand">&nbsp;</div>
+				<div class="uk-width-2-5@m">
+					<ul class="uk-list uk-list-divider learn-more-list">
+						<li>
+							<a href="fps-compliance.html">
+								Compliance
+								<span class="arrow"><span class="text">Read More</span><span uk-icon="icon: arrow-right; ratio: .8"></span></span>
+							</a>
+						</li>
+						<li>
+							<a href="fps-technology.html">
+								Technology
+								<span class="arrow"><span class="text">Read More</span><span uk-icon="icon: arrow-right; ratio: .8"></span></span>
+							</a>
+						</li>
+						<li>
+							<a href="fps-operational-support.html">
+								Operational Support
+								<span class="arrow"><span class="text">Read More</span><span uk-icon="icon: arrow-right; ratio: .8"></span></span>
+							</a>
+						</li>
+						<li>
+							<a href="fps-investment.html">
+								Investment Solutions
+								<span class="arrow"><span class="text">Read More</span><span uk-icon="icon: arrow-right; ratio: .8"></span></span>
+							</a>
+						</li>
+						<li>
+							<a href="fps-marketing.html">
+								Marketing
+								<span class="arrow"><span class="text">Read More</span><span uk-icon="icon: arrow-right; ratio: .8"></span></span>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+
+		</div>
+	</div>
+</div>
+
+
+
+<!-- Border Lines
+================================================== -->
+<div class="border-lines">
+	<svg class="diagonal-border" viewBox="0 0 500 10" preserveAspectRatio="none">
+	    <defs>
+	    	<pattern id="diagonalPattern" patternUnits="userSpaceOnUse" width="5" height="10" patternTransform="rotate(20)">
+	      		<line x1="0" y1="0" x2="0" y2="10" stroke="#1E294A" stroke-width="1"/>
+	      	</pattern>
+	    </defs>
+	    <rect width="100%" height="10" fill="url(#diagonalPattern)" />
+	</svg>
+</div>
+
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-large uk-section-default" id="get-started">
+	<div class="uk-container">
+
+		<h2 class="title">Simplify Your Life <em>With A Simple Call.</em></h2>
+
+		<div class="uk-child-width-1-3@m uk-grid-divider uk-grid-large uk-margin-large-top steps" uk-grid>
+			<div>
+				<h3 class="uk-text-secondary uk-margin-small">#1</h3>
+				<h3 class="uk-margin-small">Speak With Our Team</h3>
+				<div class="font8 lh3">
+					<p>First, we want to get to know you as a person. It’s not about your book of business for us. We’re a high-touch organization founded on strong values, and we want to be sure we’re the right fit for what you’re looking for.</p>
+				</div>
+			</div>
+			<div>
+				<h3 class="uk-text-secondary uk-margin-small">#2</h3>
+				<h3 class="uk-margin-small">Receive a Custom Plan</h3>
+				<div class="font8 lh3">
+					<p>We don’t have a one-size-fits-all approach. We’re concerned with people, so we’ll do everything we can to learn about your unique needs and your business to determine what will benefit you most.</p>
+				</div>
+			</div>
+			<div>
+				<h3 class="uk-text-secondary uk-margin-small">#3</h3>
+				<h3 class="uk-margin-small">Connect to Strong Network</h3>
+				<div class="font8 lh3">
+					<p>When you’re ready to leverage a network that’s solely focused on serving you, your experience will be personalized to your business needs. We will help you through each step and make the transition as simple as possible.</p>
+				</div>
+			</div>
+		</div>
+
+		<p><a href="connect.html" class="uk-button uk-button-primary alt">Get Started</a></p>
+
+	</div>
+</div>
+
+
+
+<!-- Section - Scroller
+================================================== -->
+<div class="uk-section uk-section-secondary scroller" aria-label="Highlights">
+	<!-- Edit the words below; the band scrolls on its own (site.js repeats them for a seamless loop). -->
+	<ul class="scrolling-text">
+		<li>National Footprint</li>
+		<li>World-Class Capabilities</li>
+		<li>Multi-Generational</li>
+		<li>Average Advisor Tenure of [XX] Years</li><!-- TODO: fill in the number -->
+		<li>Top RIA Firm</li>
+	</ul>
+</div>
+
+
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-default" id="values">
+	<div class="uk-container">
+
+		<div class="collage uk-position-relative uk-height-medium">
+			<img src="images/collage01.jpg" alt="" style="width:250px" class="uk-position-center-left" />
+			<img src="images/collage02.jpg" alt="" style="width:250px" class="uk-position-top-center" />
+			<img src="images/collage03.jpg" alt="" style="width:250px" class="uk-position-bottom-right" />
+		</div>
+
+		<div class="uk-text-center">
+			<h2>Believe In <em>Something Bigger</em></h2>
+
+			<div class="uk-width-2-3@m uk-align-center font12">
+				<p>We believe that what you build should reflect what you believe and should truly serve the lives of the people you work with. At IPI Wealth Management, there isn’t a hidden agenda. We want to build a better future.</p>
+				<p>With you.</p>
+			</div>
+
+			<p><a href="financial-professional-solutions.html" class="uk-button uk-button-primary alt">Our Solutions</a></p>
+		</div>
+
+		<div class="collage uk-position-relative uk-height-medium">
+			<img src="images/collage04.jpg" alt="" style="width:250px" class="uk-position-top-left" />
+			<img src="images/collage05.jpg" alt="" style="width:250px" class="uk-position-bottom-center" />
+			<img src="images/collage06.jpg" alt="" style="width:250px" class="uk-position-center-right" />
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Border Lines
+================================================== -->
+<div class="border-lines">
+	<svg class="diagonal-border" viewBox="0 0 500 10" preserveAspectRatio="none">
+	    <defs>
+	    	<pattern id="diagonalPattern" patternUnits="userSpaceOnUse" width="5" height="10" patternTransform="rotate(20)">
+	      		<line x1="0" y1="0" x2="0" y2="10" stroke="#F0C660" stroke-width="1"/>
+	      	</pattern>
+	    </defs>
+	    <rect width="100%" height="10" fill="url(#diagonalPattern)" />
+	</svg>
+</div>
+
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-large bg-chambray insights" id="insights">
+	<div class="uk-container">
+
+		<h2>Insights & News</h2>
+		<p>Don’t Miss The Latest From Our Team</p>
+
+	</div>
+
+
+	<div class="uk-position-relative uk-margin-large-top" uk-slider>
+
+        <div class="uk-slider-container uk-light uk-margin">
+            <div class="uk-slider-items uk-grid-small uk-child-width-4-5 uk-child-width-1-2@s uk-child-width-1-3@m uk-child-width-1-4@l">
+                <div>
+                	<div class="uk-cover-container">
+                		<canvas width="500" height="500"></canvas>
+                    	<img src="images/web/blog01.jpg" alt="" uk-cover />
+
+                    	<div class="uk-position-bottom uk-padding-small uk-overlay-gradient" style="padding-top:75px;">
+                    		<h3 style="text-transform:none;">Article title one</h3>
+                    		<a href="article.html" class="uk-link-text">Read More</a>
+                    	</div>
+                    </div>
+                </div>
+                <div>
+                	<div class="uk-cover-container">
+                		<canvas width="500" height="500"></canvas>
+                    	<img src="images/blog02.jpg" alt="" uk-cover />
+
+                    	<div class="uk-position-bottom uk-padding-small uk-overlay-gradient" style="padding-top:75px;">
+                    		<h3 style="text-transform:none;">Article title two</h3>
+                    		<a href="article.html" class="uk-link-text">Read More</a>
+                    	</div>
+                    </div>
+                </div>
+                <div>
+                	<div class="uk-cover-container">
+                		<canvas width="500" height="500"></canvas>
+                    	<img src="images/blog03.jpg" alt="" uk-cover />
+
+                    	<div class="uk-position-bottom uk-padding-small uk-overlay-gradient" style="padding-top:75px;">
+                    		<h3 style="text-transform:none;">Article title three</h3>
+                    		<a href="article.html" class="uk-link-text">Read More</a>
+                    	</div>
+                    </div>
+                </div>
+                <div>
+                	<div class="uk-cover-container">
+                		<canvas width="500" height="500"></canvas>
+                    	<img src="images/blog04.jpg" alt="" uk-cover />
+
+                    	<div class="uk-position-bottom uk-padding-small uk-overlay-gradient" style="padding-top:75px;">
+                    		<h3 style="text-transform:none;">Article title four</h3>
+                    		<a href="article.html" class="uk-link-text">Read More</a>
+                    	</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="uk-container">
+        	<div class="insights-controls">
+        		<a href class="uk-slidenav" uk-slidenav-previous uk-slider-item="previous" aria-label="Previous"></a>
+        		<a href="news.html" class="uk-button uk-button-contrast alt">Read All</a>
+        		<a href class="uk-slidenav" uk-slidenav-next uk-slider-item="next" aria-label="Next"></a>
+        	</div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-large uk-text-contrast uk-position-relative uk-background-cover" style="background-image:url('images/web/bg-extra01.jpg');">
+	<div class="uk-position-cover uk-overlay-primary"></div>
+	<div class="uk-container uk-container-small uk-position-relative">
+
+		<div class="uk-text-center uk-width-2-3@m uk-align-center">
+			<h2>Ready To See How<br />Your <em>Business</em> Can Grow?</h2>
+			<p>There’s so much we could do to help, but why just read about it? We look forward to learning more about your business and sharing what services would be relevant to your needs.</p>
+			<p><a href="connect.html" class="uk-button uk-button-secondary">Let's Connect</a></p>
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Footer
+==================================================-->
+<footer class="footer uk-section uk-section-primary uk-preserve-color uk-text-contrast">
+	<div class="uk-container">
+
+		<div class="uk-child-width-1-2 uk-child-width-1-3@s uk-child-width-1-6@l uk-grid-medium uk-margin-large-bottom" uk-grid>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="index.html#about">About IPI</a>
+						<ul class="uk-nav-sub">
+							<!-- TODO: point these at their pages when they exist -->
+							<li><a href="connect.html">Your Local Office</a></li>
+							<li><a href="index.html#values">Mission &amp; Values</a></li>
+							<li><a href="#">Leadership &amp; Team</a></li>
+							<li><a href="#">History</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="financial-professional-solutions.html">Advisor Solutions</a>
+						<ul class="uk-nav-sub">
+							<li><a href="fps-compliance.html">Compliance</a></li>
+							<li><a href="fps-technology.html">Technology</a></li>
+							<li><a href="fps-operational-support.html">Operational Support</a></li>
+							<li><a href="fps-investment.html">Investment Solutions</a></li>
+							<li><a href="fps-marketing.html">Marketing</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="index.html#get-started">For Advisors</a>
+						<ul class="uk-nav-sub">
+							<li><a href="#">Types of Advisors</a></li>
+							<li><a href="#">Success Stories</a></li>
+							<li><a href="#">FAQs</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="news.html">News</a>
+						<ul class="uk-nav-sub">
+							<li><a href="news.html">Insights</a></li>
+							<li><a href="news.html">Press Releases</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="#">Login</a>
+						<ul class="uk-nav-sub">
+							<li><a href="#">Professional</a></li>
+							<li><a href="#">Advisor</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div id="contact">
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="connect.html">Contact</a>
+						<ul class="uk-nav-sub">
+							<li><a href="tel:+12174256340">(217) 425-6340</a></li>
+							<li><a href="mailto:info@ipi.com">info@ipi.com</a></li>
+							<li><a href="https://www.google.com/maps/search/?api=1&amp;query=226+W+Eldorado+St+Decatur+IL+62522" target="_blank" rel="noopener">226 W Eldorado Street<br>Decatur, IL 62522</a></li>
+							<li><a href="#">LinkedIn</a><!-- TODO: LinkedIn URL --></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="uk-margin uk-flex uk-flex-between uk-flex-middle uk-flex-wrap" style="gap:16px;">
+			<img src="images/logo.svg" alt="IPI Wealth Management" class="footer-logo" />
+			<a href="#top" class="back-top" uk-scroll>Back to top <span uk-icon="icon: arrow-up"></span></a>
+		</div>
+		<hr style="opacity:.3;" />
+
+		<p class="font7">Securities and investment advice offered through Investment Planners, Inc. (Member FINRA/SIPC) and IPI Wealth Management, Inc., 226 W. Eldorado St. Decatur, IL 62522. 217-425-6340.</p>
+
+		<div class="font6 lh3">
+			<p>&copy; <span data-current-year>2025</span> Member FINRA/SIPC &nbsp; &nbsp; Check the background of this firm on <a class="inline-link" href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a></p>
+
+			<!-- TODO: link each item to its disclosure document -->
+			<p>IPI Form CRS | IPIWM Form CRS | Reg BI Disclosure | Privacy Policy | Disclosures | Best Execution | Business Continuity</p>
+
+			<p>Securities are not FDIC insured, are not guaranteed against market risk and may lose value. All illustrations used on this website are hypothetical and assume certain facts, figures or rates of return. Some illustrations may show how a market index has performed. An investor cannot invest in an index, although there are some investments designed to mirror index performance. Past performance is not a guarantee of future results.</p>
+
+			<p>Any guarantees for insurance products are based on the claims paying ability of the issuing insurance company. Annuities are long-term contracts intended for retirement purposes, and should not be purchased with funds for which there will be an immediate or short-term need, as early withdrawals can result in tax penalties and/or surrender charges. Neither IPI, IPI Wealth nor any of its financial professionals are permitted to give legal or tax advice on behalf of IPI or IPI Wealth, its subsidiaries or affiliates. Some individuals who are financial professionals of IPI and/or IPI Wealth may be attorneys or accountants and may separately provide tax advice or services under a name other than IPI and/or IPI Wealth, its subsidiaries or affiliates. For purposes of an investor’s overall financial, estate or retirement plan, IPI and/or IPI Wealth highly encourages its investors to obtain the independent advice and services of legal and tax professionals.</p>
+		</div>
+
+	</div>
+</footer>
+
+
+</body>
+</html>

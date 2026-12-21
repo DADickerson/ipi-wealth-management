@@ -1,0 +1,82 @@
+IPI WEALTH MANAGEMENT - HOW TO EDIT
+===================================
+
+Every page is a plain .html file. Open it in any code editor (VS Code,
+Notepad++, etc.), change the text, save, and refresh the browser.
+
+PAGES
+  index.html                              Home page
+  financial-professional-solutions.html   Solutions overview (the 5 pill buttons jump down the page)
+  fps-compliance.html                     Compliance
+  fps-technology.html                     Technology
+  fps-operational-support.html            Operational Support
+  fps-investment.html                     Investment Solutions
+  fps-marketing.html                      Marketing
+  news.html                               News & Insights list (featured story, category filter, article cards)
+  article.html                            One article - the template for every news post
+  connect.html                            Let's Connect: contact form, phone/email/office, map, next steps
+
+STYLES AND SCRIPTS
+  css/layout.css   The original design (colors, fonts, buttons). Brand colors are
+                   at the top: --primary, --secondary, --dirt, --chambray, --prairie.
+  css/site.css     Header + mobile menu, phone/tablet layouts, scrolling band,
+                   collage, footer. Loaded after layout.css.
+  js/site.js       Small helpers: footer year, scrolling band loop, pill highlight.
+  After editing a css/js file, bump the "?v=1" at the end of its link in each page
+  (to ?v=2, ?v=3 ...) so browsers load the new version.
+
+MENU
+  The menu is written twice in every page: the desktop menu (<nav class="header-nav">)
+  and the phone menu (<div id="mobile-menu">) just under it. Change both.
+  The footer is also repeated on every page; edit it the same way on each page.
+
+NEWS & INSIGHTS
+  Adding a post:
+   1. Copy article.html to a new name (e.g. article-market-update.html) and replace the
+      title, date, author, photo and text. Keep the disclosure line (check it with compliance).
+   2. In news.html copy one <li data-cat="..."> ... </li> card, point its links at the new
+      file and set data-cat to "insights", "market" or "press" (this drives the filter buttons).
+   3. Optional: update the four cards in the Insights slider on index.html and the
+      "More Insights" cards at the bottom of article pages.
+  Page numbers on news.html are made automatically (6 articles per page, newest first).
+  To show more per page change data-per-page="6" on <ul class="js-news">. The filter
+  buttons and page numbers work together (js/site.js).
+  To add a filter category, add a button in <ul class="news-filter"> with
+  data-news-filter="yourname" and use data-cat="yourname" on its cards.
+
+PLACEHOLDERS - search each file for "Lorem ipsum" or "Placeholder"
+  - Professional / Advisor login links (header, mobile menu, footer)
+  - "XX years" figures on the home page (card + scrolling band)
+  - Insights & News article titles on the home page, news.html and article.html
+    (dates, authors, summaries, article text) and the news.html page numbers
+  - Footer links that have no page yet (Leadership, History, Types of Advisors,
+    Success Stories, FAQs, Press Releases, LinkedIn) and the disclosure documents
+  - Technology page: Wealthbox bullet points, Multi-Custodial intro
+  - Operational Support / Investment / Marketing pages: second feature block
+    (heading, text, bullets) and its photo - swap
+    <div class="ph-photo ...">Lorem ipsum Photo</div>
+    for <img src="images/your-photo.jpg" alt="" class="uk-width-1-1 uk-border-rounded uk-box-shadow-large" />
+  - Operational Support page: "Why Work With Us" text
+
+IMAGES
+  images/          original full-size photos (kept as-is)
+  images/web/      smaller copies the pages use so they load fast.
+  To change a photo: put the new file in images/ (or images/web/) and update the
+  src="..." in the page. Keep big photos under ~2000px wide.
+  Favicon: images/favicon.png and images/apple-touch-icon.png.
+
+SCROLLING BAND (home page)
+  Edit the words inside <ul class="scrolling-text">. site.js repeats them
+  automatically so the loop is seamless.
+
+CONTACT / LET'S CONNECT PAGE
+  "Let's Connect", "Contact The IPI Team", "Get Started" and "Find an Advisor" buttons all
+  open connect.html. "Find an Advisor" uses connect.html?topic=advisor, which picks
+  "Looking for an advisor" in the form automatically.
+  Lorem ipsum The form cannot send email by itself: in connect.html set action="" on
+  <form class="connect-form"> to a form service (Formspree, Netlify Forms, a mailer) and
+  remove data-demo. Until then Send checks the fields and shows a thank-you note.
+  Office hours on connect.html are a placeholder.
+
+BACKUP
+  The files as they were before this cleanup are in _backup_before_cleanup/.

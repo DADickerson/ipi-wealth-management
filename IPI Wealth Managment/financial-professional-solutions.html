@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+  	================================================== -->
+	<meta charset="utf-8">
+	<title>Financial Professional Solutions | IPI Wealth Management</title>
+	<meta name="description" content="The tools you need, when you need them: compliance, technology, operations, investment solutions and marketing for independent financial professionals.">
+
+	<!-- Mobile Specific Metas
+  	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+  	================================================== -->
+  	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/uikit.min.css" /> 
+	<link rel="stylesheet" href="css/layout.css?v=1" />
+	<link rel="stylesheet" href="css/site.css?v=4" />
+    <script type="text/javascript" src="js/uikit.min.js"></script>
+    <script type="text/javascript" src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=4" defer></script>
+	
+</head>
+<body>
+
+<!-- Header
+==================================================
+     Menu links are in two places: the desktop menu (header-nav) and the
+     mobile menu (#mobile-menu) just below it. Update both when adding a page. -->
+<header class="header uk-section-primary" id="top">
+	<div class="utl uk-visible@m">
+		<div class="uk-container">
+			<div class="utl-row">
+				<div>Check the background of this firm on <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a></div>
+				<ul class="uk-subnav">
+					<!-- TODO: add the real login addresses -->
+					<li><a href="#">Professional Login</a></li>
+					<li><a href="#">Advisor Login</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="uk-container">
+		<div class="header-bar">
+			<a href="index.html" class="header-logo"><img src="images/logo.svg" alt="IPI Wealth Management" class="logo" width="230" height="39" /></a>
+
+			<nav class="header-nav uk-navbar-container uk-navbar-transparent uk-visible@l" uk-navbar="mode: hover; offset: 0; dropbar: false">
+				<div class="uk-navbar-left">
+					<ul class="uk-navbar-nav">
+						<li><a href="index.html#about">About IPI</a></li>
+						<li class="uk-active">
+							<a href="financial-professional-solutions.html">Solutions <span uk-navbar-parent-icon></span></a>
+							<div class="uk-navbar-dropdown">
+								<ul class="uk-nav uk-navbar-dropdown-nav">
+							<li class="uk-active"><a href="financial-professional-solutions.html">All Solutions</a></li>
+							<li class="uk-nav-divider"></li>
+							<li><a href="fps-compliance.html">Compliance</a></li>
+							<li><a href="fps-technology.html">Technology</a></li>
+							<li><a href="fps-operational-support.html">Operational Support</a></li>
+							<li><a href="fps-investment.html">Investment Solutions</a></li>
+							<li><a href="fps-marketing.html">Marketing</a></li>
+								</ul>
+							</div>
+						</li>
+						<li><a href="index.html#values">For Clients</a></li>
+						<li><a href="index.html#get-started">For Advisors</a></li>
+						<li><a href="news.html">News &amp; Insights</a></li>
+					</ul>
+				</div>
+			</nav>
+
+			<div class="header-tools">
+				<a href="connect.html" class="uk-button uk-button-contrast alt uk-visible@s">Let's Connect</a>
+				<button class="menu-toggle uk-hidden@l" type="button" uk-toggle="target: #mobile-menu" aria-label="Open menu"><span uk-icon="icon: menu; ratio: 1.2"></span></button>
+			</div>
+		</div>
+	</div>
+</header>
+
+<!-- Mobile menu (shown below 1200px wide) -->
+<div id="mobile-menu" class="mobile-menu" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<a href="index.html"><img src="images/logo.svg" alt="IPI Wealth Management" class="mm-logo" /></a>
+		<ul class="uk-nav uk-nav-default">
+			<li><a href="index.html#about">About IPI</a></li>
+			<li class="uk-active"><a href="financial-professional-solutions.html">Solutions</a>
+				<ul class="uk-nav-sub">
+					<li class="uk-active"><a href="financial-professional-solutions.html">All Solutions</a></li>
+					<li><a href="fps-compliance.html">Compliance</a></li>
+					<li><a href="fps-technology.html">Technology</a></li>
+					<li><a href="fps-operational-support.html">Operational Support</a></li>
+					<li><a href="fps-investment.html">Investment Solutions</a></li>
+					<li><a href="fps-marketing.html">Marketing</a></li>
+				</ul>
+			</li>
+			<li><a href="index.html#values">For Clients</a></li>
+			<li><a href="index.html#get-started">For Advisors</a></li>
+			<li><a href="news.html">News &amp; Insights</a></li>
+		</ul>
+		<a href="connect.html" class="uk-button uk-button-secondary mm-cta">Let's Connect</a>
+		<div class="mm-utl">
+			Check the background of this firm on <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a>
+			<ul>
+				<li><a href="#">Professional Login</a></li>
+				<li><a href="#">Advisor Login</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+<!-- Hero
+================================================== -->
+<div class="hero uk-clearfix uk-position-relative split split-chambray">
+	<div class="uk-width-2-3 uk-float-right split-media">
+		<div class="uk-position-relative uk-visible-toggle" tabindex="-1" uk-slideshow="ratio: 1116:960; min-height:650px;">
+			<div class="uk-slideshow-items">
+				<div>
+					<img src="images/web/hero-FPS.jpg" alt="" uk-cover>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="overlay uk-position-top-left uk-width-2-5 chambray"></div>
+
+	<div class="uk-position-center uk-width-1-1 uk-light split-text">
+		<div class="uk-container">
+			<div class="uk-width-1-3 split-copy">
+				<div class="w600">Financial Professional Support</div>
+				<h1 class="uk-margin-small">The Tools You Need. When You Need Them.</h1>
+				<p>It’s all about you and your clients. When you need a solution, we have an answer—for your business now and as you grow into the future.</p>
+				<p><a href="connect.html?topic=advisor" class="uk-button uk-button-contrast alt">Find an Advisor</a></p>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Border Lines
+================================================== -->
+<div class="border-lines" style="background-color:#EAE4DC;">
+	<svg class="diagonal-border" viewBox="0 0 500 10" preserveAspectRatio="none">
+	    <defs>
+	    	<pattern id="diagonalPattern" patternUnits="userSpaceOnUse" width="5" height="10" patternTransform="rotate(20)">
+	      		<line x1="0" y1="0" x2="0" y2="10" stroke="#1E294A" stroke-width="1"/>
+	      	</pattern>
+	    </defs>
+	    <rect width="100%" height="10" fill="url(#diagonalPattern)" />
+	</svg>
+</div>
+
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-large uk-section-default" style="background: linear-gradient(to bottom, #ebe5dc 0%, #ffffff 100%);">
+	<div class="uk-container">
+
+		<div class="uk-width-1-1@m uk-margin-auto">
+			<h2 class="uk-text-center">Win In Every Area Of Your Business</h2>
+
+			<!-- Pill Navigation Container -->
+			<div class="pill-container" style="max-width: 680px; margin-left: auto; margin-right: auto;">
+				
+				<!-- Top row (3 pills) -->
+				<ul
+					class="pill-row uk-flex uk-flex-center uk-border-pill uk-flex-nowrap uk-padding-small uk-margin-small-bottom"
+					style="background-color: #fff; border: 2px solid #1e294a; list-style: none; margin: 0; padding-left: 0;"
+					uk-switcher="connect: #content-switcher; animation: uk-animation-fade"
+				>
+					<li style="margin: 0 4px;">
+						<a href="#comp" uk-scroll class="pill-nav-button uk-button uk-button-small uk-border-pill">Compliance</a>
+					</li>
+					<li style="margin: 0 4px;">
+						<a href="#tech" uk-scroll class="pill-nav-button uk-button uk-button-small uk-border-pill">Technology</a>
+					</li>
+					<li style="margin: 0 4px;">
+						<a href="#ops" uk-scroll class="pill-nav-button uk-button uk-button-small uk-border-pill">Operations</a>
+					</li>
+				</ul>
+
+				<!-- Bottom row (2 pills) -->
+				<ul
+					class="pill-row uk-flex uk-flex-center uk-border-pill uk-flex-nowrap uk-padding-small"
+					style="background-color: #fff; border: 2px solid #1e294a; list-style: none; margin: 0; padding-left: 0;"
+					uk-switcher="connect: #content-switcher; animation: uk-animation-fade"
+				>
+					<li style="margin: 0 4px;">
+						<a href="#invest" uk-scroll class="pill-nav-button uk-button uk-button-small uk-border-pill">Investment Solutions</a>
+					</li>
+					<li style="margin: 0 4px;">
+						<a href="#market" uk-scroll class="pill-nav-button uk-button uk-button-small uk-border-pill">Marketing</a>
+					</li>
+				</ul>
+
+			</div>
+
+
+			<div class="uk-width-3-4@m uk-margin-auto uk-margin-large-top">
+				<div id="comp" class="uk-margin-large-top fps-block">
+					<p class="uk-text-center" style="color: rgb(157, 159, 132); margin-bottom: 0.1em;">Compliance</p>
+					<h3 class="uk-text-center uk-text-capitalize" style="margin-top: 0;">Serve Clients Without Worry</h3>
+				
+					<div class="uk-container">
+						<div class="uk-child-width-1-2@m uk-margin-top uk-grid" uk-grid>
+							<div>
+								<div class="uk-text-left">
+									<p>
+										Your reputation is your business. We’re here to help you protect that. The trust you build with clients is of the utmost importance. You don’t have time to worry about the ambiguity of compliance regulations. With our team by your side, you can be confident that we’re doing our due diligence to protect your business.
+									</p>
+									<ul class="lightening-list">
+										<li>Choose a structure that suits your needs</li>
+										<li>Strengthen your client focus</li>
+										<li>Avoid reputational risk</li>
+									</ul>
+									<a href="fps-compliance.html" class="uk-button uk-button-tri uk-margin-top">Learn More</a>
+								</div>
+							</div>
+							<div>
+								<img src="images/web/FPS-img1.jpg" alt="">
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="tech" class="uk-margin-large-top fps-block">
+					<p class="uk-text-center" style="color: rgb(157, 159, 132); margin-bottom: 0.1em;">Technology</p>
+					<h3 class="uk-text-center uk-text-capitalize" style="margin-top: 0;">Make Powerful Decisions</h3>
+				
+					<div class="uk-container">
+						<div class="uk-child-width-1-2@m uk-margin-top uk-grid" uk-grid>
+							<div>
+								<div class="uk-text-left">
+									<p>
+										Access the industry’s leading technology solutions for your business needs. Streamline your management process, offer more to your clients in less time and harness data with a click of a button.
+									</p>
+									<ul class="lightening-list">
+										<li>Simplify data aggregation</li>
+										<li>Optimize performance reporting</li>
+										<li>Track tasks</li>
+										<li>Offload meticulous operations</li>
+										<li>Go paperless</li>
+									</ul>
+									<a href="fps-technology.html" class="uk-button uk-button-tri uk-margin-top">Learn More</a>
+								</div>
+							</div>
+							<div class="uk-flex-first@m">
+								<img src="images/web/FPS-img2.jpg" alt="">
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="ops" class="uk-margin-large-top fps-block">
+					<p class="uk-text-center" style="color: rgb(157, 159, 132); margin-bottom: 0.1em;">Operations</p>
+					<h3 class="uk-text-center uk-text-capitalize" style="margin-top: 0;">Evolve With Strategic Growth</h3>
+				
+					<div class="uk-container">
+						<div class="uk-child-width-1-2@m uk-margin-top uk-grid" uk-grid>
+							<div>
+								<div class="uk-text-left">
+									<p>
+										Stay agile and adapt to the ever-changing industry with our tailored advice and solutions. We’ll collaborate closely with you to support your business growth at every stage. Ready to bring your vision to life?
+									</p>
+									<ul class="lightening-list">
+										<li>Scale your capabilities</li>
+										<li>Access a full suite of business support</li>
+										<li>Streamline your technology</li>
+										<li>Manage assets with ease</li>
+										<li>Train your teams in person or virtually</li>
+										<li>Refine your marketing</li>
+										<li>Improve your research</li>
+										<li>Prepare a succession plan</li>
+									</ul>
+									<a href="fps-operational-support.html" class="uk-button uk-button-tri uk-margin-top">Learn More</a>
+								</div>
+							</div>
+							<div>
+								<img src="images/web/FPS-img3.jpg" alt="">
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="invest" class="uk-margin-large-top fps-block">
+					<p class="uk-text-center" style="color: rgb(157, 159, 132); margin-bottom: 0.1em;">Investment Solutions</p>
+					<h3 class="uk-text-center uk-text-capitalize" style="margin-top: 0;">Advise Using World-Class Expertise</h3>
+				
+					<div class="uk-container">
+						<div class="uk-child-width-1-2@m uk-margin-top uk-grid" uk-grid>
+							<div>
+								<div class="uk-text-left">
+									<p>
+										Access customized strategies, world-class research, and capital markets insight that are backed by a powerhouse investment committee. Our Investment Solutions allow you to make decisions with authority and precision. This isn’t just an investment resource, it’s a competitive edge.
+									</p>
+									<ul class="lightening-list">
+										<li>Insights from a team of CFAs, CFPs, and CPAs</li>
+										<li>Timely economic commentary and market reviews</li>
+										<li>Access developed model portfolios</li>
+										<li>Seamlessly operate on multiple trading platforms</li>
+										<li>Connect with top-tier investment managers</li>
+									</ul>
+									<a href="fps-investment.html" class="uk-button uk-button-tri uk-margin-top">Learn More</a>
+								</div>
+							</div>
+							<div class="uk-flex-first@m">
+								<img src="images/web/FPS-img4.jpg" alt="">
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="market" class="uk-margin-large-top fps-block">
+					<p class="uk-text-center" style="color: rgb(157, 159, 132); margin-bottom: 0.1em;">Marketing</p>
+					<h3 class="uk-text-center uk-text-capitalize" style="margin-top: 0;">Reach your audience</h3>
+				
+					<div class="uk-container">
+						<div class="uk-child-width-1-2@m uk-margin-top uk-grid" uk-grid>
+							<div>
+								<div class="uk-text-left">
+									<p>
+										Distinguish yourself as a valuable resource and avoid getting lost in the crowd. We have the tools
+										to elevate your brand, social media presence, web pages, and other marketing materials, whether
+										you use your own brand or the IPI brand. Our marketing team is dedicated to supporting your needs,
+										and you will rarely incur additional charges for their expertise.
+									</p>
+									<ul class="lightening-list">
+										<li>Flexible branding options</li>
+										<li>Target your audience</li>
+										<li>Strengthen your brand presence</li>
+										<li>Market to your community</li>
+										<li>Elevate your advertising</li>
+									</ul>
+									<a href="fps-marketing.html" class="uk-button uk-button-tri uk-margin-top">Learn More</a>
+								</div>
+							</div>
+							<div>
+								<div class="uk-inline uk-width-expand">
+									<img src="images/web/FPS-img5.jpg" alt="">
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+</div>
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-large uk-text-contrast uk-position-relative uk-background-cover" style="background-image:url('images/web/FPS-bottom.jpg');">
+	<div class="uk-position-cover uk-overlay-primary"></div>
+	<div class="uk-container uk-container-small uk-position-relative">
+
+		<div class="uk-text-center uk-width-2-3@m uk-align-center">
+			<h2>Partner With IPI</h2>
+			<p>We want to see you succeed. Let’s talk about how our services can move your business forward.</p>
+			<p><a href="connect.html" class="uk-button uk-button-secondary">Contact The IPI Team</a></p>
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Footer
+==================================================-->
+<footer class="footer uk-section uk-section-primary uk-preserve-color uk-text-contrast">
+	<div class="uk-container">
+
+		<div class="uk-child-width-1-2 uk-child-width-1-3@s uk-child-width-1-6@l uk-grid-medium uk-margin-large-bottom" uk-grid>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="index.html#about">About IPI</a>
+						<ul class="uk-nav-sub">
+							<!-- TODO: point these at their pages when they exist -->
+							<li><a href="connect.html">Your Local Office</a></li>
+							<li><a href="index.html#values">Mission &amp; Values</a></li>
+							<li><a href="#">Leadership &amp; Team</a></li>
+							<li><a href="#">History</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="financial-professional-solutions.html">Advisor Solutions</a>
+						<ul class="uk-nav-sub">
+							<li><a href="fps-compliance.html">Compliance</a></li>
+							<li><a href="fps-technology.html">Technology</a></li>
+							<li><a href="fps-operational-support.html">Operational Support</a></li>
+							<li><a href="fps-investment.html">Investment Solutions</a></li>
+							<li><a href="fps-marketing.html">Marketing</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="index.html#get-started">For Advisors</a>
+						<ul class="uk-nav-sub">
+							<li><a href="#">Types of Advisors</a></li>
+							<li><a href="#">Success Stories</a></li>
+							<li><a href="#">FAQs</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="news.html">News</a>
+						<ul class="uk-nav-sub">
+							<li><a href="news.html">Insights</a></li>
+							<li><a href="news.html">Press Releases</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="#">Login</a>
+						<ul class="uk-nav-sub">
+							<li><a href="#">Professional</a></li>
+							<li><a href="#">Advisor</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div id="contact">
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="connect.html">Contact</a>
+						<ul class="uk-nav-sub">
+							<li><a href="tel:+12174256340">(217) 425-6340</a></li>
+							<li><a href="mailto:info@ipi.com">info@ipi.com</a></li>
+							<li><a href="https://www.google.com/maps/search/?api=1&amp;query=226+W+Eldorado+St+Decatur+IL+62522" target="_blank" rel="noopener">226 W Eldorado Street<br>Decatur, IL 62522</a></li>
+							<li><a href="#">LinkedIn</a><!-- TODO: LinkedIn URL --></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="uk-margin uk-flex uk-flex-between uk-flex-middle uk-flex-wrap" style="gap:16px;">
+			<img src="images/logo.svg" alt="IPI Wealth Management" class="footer-logo" />
+			<a href="#top" class="back-top" uk-scroll>Back to top <span uk-icon="icon: arrow-up"></span></a>
+		</div>
+		<hr style="opacity:.3;" />
+
+		<p class="font7">Securities and investment advice offered through Investment Planners, Inc. (Member FINRA/SIPC) and IPI Wealth Management, Inc., 226 W. Eldorado St. Decatur, IL 62522. 217-425-6340.</p>
+
+		<div class="font6 lh3">
+			<p>&copy; <span data-current-year>2025</span> Member FINRA/SIPC &nbsp; &nbsp; Check the background of this firm on <a class="inline-link" href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a></p>
+
+			<!-- TODO: link each item to its disclosure document -->
+			<p>IPI Form CRS | IPIWM Form CRS | Reg BI Disclosure | Privacy Policy | Disclosures | Best Execution | Business Continuity</p>
+
+			<p>Securities are not FDIC insured, are not guaranteed against market risk and may lose value. All illustrations used on this website are hypothetical and assume certain facts, figures or rates of return. Some illustrations may show how a market index has performed. An investor cannot invest in an index, although there are some investments designed to mirror index performance. Past performance is not a guarantee of future results.</p>
+
+			<p>Any guarantees for insurance products are based on the claims paying ability of the issuing insurance company. Annuities are long-term contracts intended for retirement purposes, and should not be purchased with funds for which there will be an immediate or short-term need, as early withdrawals can result in tax penalties and/or surrender charges. Neither IPI, IPI Wealth nor any of its financial professionals are permitted to give legal or tax advice on behalf of IPI or IPI Wealth, its subsidiaries or affiliates. Some individuals who are financial professionals of IPI and/or IPI Wealth may be attorneys or accountants and may separately provide tax advice or services under a name other than IPI and/or IPI Wealth, its subsidiaries or affiliates. For purposes of an investor’s overall financial, estate or retirement plan, IPI and/or IPI Wealth highly encourages its investors to obtain the independent advice and services of legal and tax professionals.</p>
+		</div>
+
+	</div>
+</footer>
+
+
+</body>
+</html>

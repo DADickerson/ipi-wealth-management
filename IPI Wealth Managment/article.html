@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<!-- Basic Page Needs
+  	================================================== -->
+	<meta charset="utf-8">
+	<title>Article Title | IPI Wealth Management</title>
+	<meta name="description" content="Insights for independent financial professionals from IPI Wealth Management.">
+
+	<!-- Mobile Specific Metas
+  	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+  	================================================== -->
+  	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/uikit.min.css" /> 
+	<link rel="stylesheet" href="css/layout.css?v=1" />
+	<link rel="stylesheet" href="css/site.css?v=4" />
+    <script type="text/javascript" src="js/uikit.min.js"></script>
+    <script type="text/javascript" src="js/uikit-icons.min.js"></script>
+	<script src="js/site.js?v=4" defer></script>
+	
+</head>
+<body>
+
+<!-- Header
+==================================================
+     Menu links are in two places: the desktop menu (header-nav) and the
+     mobile menu (#mobile-menu) just below it. Update both when adding a page. -->
+<header class="header uk-section-primary" id="top">
+	<div class="utl uk-visible@m">
+		<div class="uk-container">
+			<div class="utl-row">
+				<div>Check the background of this firm on <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a></div>
+				<ul class="uk-subnav">
+					<!-- TODO: add the real login addresses -->
+					<li><a href="#">Professional Login</a></li>
+					<li><a href="#">Advisor Login</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="uk-container">
+		<div class="header-bar">
+			<a href="index.html" class="header-logo"><img src="images/logo.svg" alt="IPI Wealth Management" class="logo" width="230" height="39" /></a>
+
+			<nav class="header-nav uk-navbar-container uk-navbar-transparent uk-visible@l" uk-navbar="mode: hover; offset: 0; dropbar: false">
+				<div class="uk-navbar-left">
+					<ul class="uk-navbar-nav">
+						<li><a href="index.html#about">About IPI</a></li>
+						<li>
+							<a href="financial-professional-solutions.html">Solutions <span uk-navbar-parent-icon></span></a>
+							<div class="uk-navbar-dropdown">
+								<ul class="uk-nav uk-navbar-dropdown-nav">
+							<li><a href="financial-professional-solutions.html">All Solutions</a></li>
+							<li class="uk-nav-divider"></li>
+							<li><a href="fps-compliance.html">Compliance</a></li>
+							<li><a href="fps-technology.html">Technology</a></li>
+							<li><a href="fps-operational-support.html">Operational Support</a></li>
+							<li><a href="fps-investment.html">Investment Solutions</a></li>
+							<li><a href="fps-marketing.html">Marketing</a></li>
+								</ul>
+							</div>
+						</li>
+						<li><a href="index.html#values">For Clients</a></li>
+						<li><a href="index.html#get-started">For Advisors</a></li>
+						<li class="uk-active"><a href="news.html">News &amp; Insights</a></li>
+					</ul>
+				</div>
+			</nav>
+
+			<div class="header-tools">
+				<a href="connect.html" class="uk-button uk-button-contrast alt uk-visible@s">Let's Connect</a>
+				<button class="menu-toggle uk-hidden@l" type="button" uk-toggle="target: #mobile-menu" aria-label="Open menu"><span uk-icon="icon: menu; ratio: 1.2"></span></button>
+			</div>
+		</div>
+	</div>
+</header>
+
+<!-- Mobile menu (shown below 1200px wide) -->
+<div id="mobile-menu" class="mobile-menu" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<a href="index.html"><img src="images/logo.svg" alt="IPI Wealth Management" class="mm-logo" /></a>
+		<ul class="uk-nav uk-nav-default">
+			<li><a href="index.html#about">About IPI</a></li>
+			<li><a href="financial-professional-solutions.html">Solutions</a>
+				<ul class="uk-nav-sub">
+					<li><a href="financial-professional-solutions.html">All Solutions</a></li>
+					<li><a href="fps-compliance.html">Compliance</a></li>
+					<li><a href="fps-technology.html">Technology</a></li>
+					<li><a href="fps-operational-support.html">Operational Support</a></li>
+					<li><a href="fps-investment.html">Investment Solutions</a></li>
+					<li><a href="fps-marketing.html">Marketing</a></li>
+				</ul>
+			</li>
+			<li><a href="index.html#values">For Clients</a></li>
+			<li><a href="index.html#get-started">For Advisors</a></li>
+			<li class="uk-active"><a href="news.html">News &amp; Insights</a></li>
+		</ul>
+		<a href="connect.html" class="uk-button uk-button-secondary mm-cta">Let's Connect</a>
+		<div class="mm-utl">
+			Check the background of this firm on <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a>
+			<ul>
+				<li><a href="#">Professional Login</a></li>
+				<li><a href="#">Advisor Login</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+
+
+<!-- Article Title
+================================================== -->
+<!-- Copy this file for each new article (e.g. article-market-update.html) and
+     link to it from news.html and the Insights slider on index.html. -->
+<div class="page-hero bg-chambray">
+	<div class="uk-container uk-container-small">
+		<ul class="uk-breadcrumb page-crumbs">
+			<li><a href="index.html">Home</a></li>
+			<li><a href="news.html">News &amp; Insights</a></li>
+			<li><span>Article</span></li>
+		</ul>
+		<div class="news-meta"><span class="news-cat">Insights</span><span class="news-date">[Month DD, YYYY]</span></div>
+		<h1 class="uk-margin-small">Article Title Goes Here</h1>
+		<p class="page-hero-lead">By [Author Name], [Title] &nbsp;·&nbsp; [X] min read</p>
+	</div>
+</div>
+
+<!-- Border Lines
+================================================== -->
+<div class="border-lines">
+	<svg class="diagonal-border" viewBox="0 0 500 10" preserveAspectRatio="none">
+	    <defs>
+	    	<pattern id="diagonalPattern" patternUnits="userSpaceOnUse" width="5" height="10" patternTransform="rotate(20)">
+	      		<line x1="0" y1="0" x2="0" y2="10" stroke="#1E294A" stroke-width="1"/>
+	      	</pattern>
+	    </defs>
+	    <rect width="100%" height="10" fill="url(#diagonalPattern)" />
+	</svg>
+</div>
+
+
+<!-- Article
+================================================== -->
+<div class="uk-section uk-section-default">
+	<div class="uk-container uk-container-small">
+
+		<figure class="article-figure">
+			<img src="images/web/blog01.jpg" alt="Placeholder image" />
+			<figcaption>Lorem ipsum dolor sit amet.</figcaption>
+		</figure>
+
+		<article class="article-body">
+			<p class="article-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim.</p>
+
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis.</p>
+
+			<h2>Section <em>Heading</em></h2>
+			<p>Lorem ipsum dolor sit amet, consectetur.</p>
+
+			<ul class="lightening-list">
+				<li>Key point one</li>
+				<li>Key point two</li>
+				<li>Key point three</li>
+			</ul>
+
+			<blockquote>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+				<cite>[Name], [Title]</cite>
+			</blockquote>
+
+			<h2>Another <em>Heading</em></h2>
+			<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed. <a href="connect.html">contact the IPI team</a> with questions.</p>
+
+			<p class="article-disclosure">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+		</article>
+
+		<div class="article-share">
+			<a href="news.html" class="uk-button uk-button-primary alt"><span uk-icon="icon: arrow-left; ratio: .8"></span> All News</a>
+			<div class="article-share-links">
+				<span>Share</span>
+				<!-- TODO: add the article's full web address to these share links once it is live -->
+				<a href="https://www.linkedin.com/sharing/share-offsite/?url=" target="_blank" rel="noopener" aria-label="Share on LinkedIn" uk-icon="linkedin"></a>
+				<a href="mailto:?subject=IPI%20Wealth%20Management%20article" aria-label="Share by email" uk-icon="mail"></a>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Related Articles
+================================================== -->
+<div class="uk-section uk-section-muted">
+	<div class="uk-container">
+		<h2 class="title">More <em>Insights</em></h2>
+		<div class="uk-child-width-1-2@s uk-child-width-1-3@m uk-grid-match news-grid related-grid uk-margin-medium-top" uk-grid>
+			<div>
+				<article class="news-card">
+					<a href="article.html" class="news-card-media" tabindex="-1" aria-hidden="true">
+						<img src="images/blog02.jpg" alt="" loading="lazy" />
+					</a>
+					<div class="news-card-body">
+						<div class="news-meta"><span class="news-cat">Market Commentary</span><span class="news-date">[Month DD, YYYY]</span></div>
+						<h3><a href="article.html">Article title two</a></h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+						<a href="article.html" class="news-more">Read More <span uk-icon="icon: arrow-right; ratio: .8"></span></a>
+					</div>
+				</article>
+			</div>
+			<div>
+				<article class="news-card">
+					<a href="article.html" class="news-card-media" tabindex="-1" aria-hidden="true">
+						<img src="images/blog03.jpg" alt="" loading="lazy" />
+					</a>
+					<div class="news-card-body">
+						<div class="news-meta"><span class="news-cat">Press Releases</span><span class="news-date">[Month DD, YYYY]</span></div>
+						<h3><a href="article.html">Article title three</a></h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+						<a href="article.html" class="news-more">Read More <span uk-icon="icon: arrow-right; ratio: .8"></span></a>
+					</div>
+				</article>
+			</div>
+			<div>
+				<article class="news-card">
+					<a href="article.html" class="news-card-media" tabindex="-1" aria-hidden="true">
+						<img src="images/blog04.jpg" alt="" loading="lazy" />
+					</a>
+					<div class="news-card-body">
+						<div class="news-meta"><span class="news-cat">Insights</span><span class="news-date">[Month DD, YYYY]</span></div>
+						<h3><a href="article.html">Article title four</a></h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+						<a href="article.html" class="news-more">Read More <span uk-icon="icon: arrow-right; ratio: .8"></span></a>
+					</div>
+				</article>
+			</div>
+		</div>
+		<p class="uk-text-center uk-margin-large-top"><a href="news.html" class="uk-button uk-button-primary alt">View All News</a></p>
+	</div>
+</div>
+
+<!-- Section - Default
+================================================== -->
+<div class="uk-section uk-section-large uk-text-contrast uk-position-relative uk-background-cover" style="background-image:url('images/web/bg-extra01.jpg');">
+	<div class="uk-position-cover uk-overlay-primary"></div>
+	<div class="uk-container uk-container-small uk-position-relative">
+
+		<div class="uk-text-center uk-width-2-3@m uk-align-center">
+			<h2>Ready To See How<br />Your <em>Business</em> Can Grow?</h2>
+			<p>There’s so much we could do to help, but why just read about it? We look forward to learning more about your business and sharing what services would be relevant to your needs.</p>
+			<p><a href="connect.html" class="uk-button uk-button-secondary">Let's Connect</a></p>
+		</div>
+
+	</div>
+</div>
+
+
+<!-- Footer
+==================================================-->
+<footer class="footer uk-section uk-section-primary uk-preserve-color uk-text-contrast">
+	<div class="uk-container">
+
+		<div class="uk-child-width-1-2 uk-child-width-1-3@s uk-child-width-1-6@l uk-grid-medium uk-margin-large-bottom" uk-grid>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="index.html#about">About IPI</a>
+						<ul class="uk-nav-sub">
+							<!-- TODO: point these at their pages when they exist -->
+							<li><a href="connect.html">Your Local Office</a></li>
+							<li><a href="index.html#values">Mission &amp; Values</a></li>
+							<li><a href="#">Leadership &amp; Team</a></li>
+							<li><a href="#">History</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="financial-professional-solutions.html">Advisor Solutions</a>
+						<ul class="uk-nav-sub">
+							<li><a href="fps-compliance.html">Compliance</a></li>
+							<li><a href="fps-technology.html">Technology</a></li>
+							<li><a href="fps-operational-support.html">Operational Support</a></li>
+							<li><a href="fps-investment.html">Investment Solutions</a></li>
+							<li><a href="fps-marketing.html">Marketing</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="index.html#get-started">For Advisors</a>
+						<ul class="uk-nav-sub">
+							<li><a href="#">Types of Advisors</a></li>
+							<li><a href="#">Success Stories</a></li>
+							<li><a href="#">FAQs</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="news.html">News</a>
+						<ul class="uk-nav-sub">
+							<li><a href="news.html">Insights</a></li>
+							<li><a href="news.html">Press Releases</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div>
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="#">Login</a>
+						<ul class="uk-nav-sub">
+							<li><a href="#">Professional</a></li>
+							<li><a href="#">Advisor</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div id="contact">
+				<ul class="uk-nav">
+					<li class="uk-parent">
+						<a href="connect.html">Contact</a>
+						<ul class="uk-nav-sub">
+							<li><a href="tel:+12174256340">(217) 425-6340</a></li>
+							<li><a href="mailto:info@ipi.com">info@ipi.com</a></li>
+							<li><a href="https://www.google.com/maps/search/?api=1&amp;query=226+W+Eldorado+St+Decatur+IL+62522" target="_blank" rel="noopener">226 W Eldorado Street<br>Decatur, IL 62522</a></li>
+							<li><a href="#">LinkedIn</a><!-- TODO: LinkedIn URL --></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="uk-margin uk-flex uk-flex-between uk-flex-middle uk-flex-wrap" style="gap:16px;">
+			<img src="images/logo.svg" alt="IPI Wealth Management" class="footer-logo" />
+			<a href="#top" class="back-top" uk-scroll>Back to top <span uk-icon="icon: arrow-up"></span></a>
+		</div>
+		<hr style="opacity:.3;" />
+
+		<p class="font7">Securities and investment advice offered through Investment Planners, Inc. (Member FINRA/SIPC) and IPI Wealth Management, Inc., 226 W. Eldorado St. Decatur, IL 62522. 217-425-6340.</p>
+
+		<div class="font6 lh3">
+			<p>&copy; <span data-current-year>2025</span> Member FINRA/SIPC &nbsp; &nbsp; Check the background of this firm on <a class="inline-link" href="https://brokercheck.finra.org/" target="_blank" rel="noopener">FINRA’s BrokerCheck</a></p>
+
+			<!-- TODO: link each item to its disclosure document -->
+			<p>IPI Form CRS | IPIWM Form CRS | Reg BI Disclosure | Privacy Policy | Disclosures | Best Execution | Business Continuity</p>
+
+			<p>Securities are not FDIC insured, are not guaranteed against market risk and may lose value. All illustrations used on this website are hypothetical and assume certain facts, figures or rates of return. Some illustrations may show how a market index has performed. An investor cannot invest in an index, although there are some investments designed to mirror index performance. Past performance is not a guarantee of future results.</p>
+
+			<p>Any guarantees for insurance products are based on the claims paying ability of the issuing insurance company. Annuities are long-term contracts intended for retirement purposes, and should not be purchased with funds for which there will be an immediate or short-term need, as early withdrawals can result in tax penalties and/or surrender charges. Neither IPI, IPI Wealth nor any of its financial professionals are permitted to give legal or tax advice on behalf of IPI or IPI Wealth, its subsidiaries or affiliates. Some individuals who are financial professionals of IPI and/or IPI Wealth may be attorneys or accountants and may separately provide tax advice or services under a name other than IPI and/or IPI Wealth, its subsidiaries or affiliates. For purposes of an investor’s overall financial, estate or retirement plan, IPI and/or IPI Wealth highly encourages its investors to obtain the independent advice and services of legal and tax professionals.</p>
+		</div>
+
+	</div>
+</footer>
+
+
+</body>
+</html>

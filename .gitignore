@@ -1,0 +1,44 @@
+# Secrets and server files
+wp-config.php
+.env
+.htaccess
+.user.ini
+php.ini
+*.sql
+*.log
+error_log
+
+# WordPress core, plugins and uploads (only the theme belongs here)
+wp-admin/
+wp-includes/
+wp-content/plugins/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade*/
+inc/acf/
+
+# System files, archives and backups
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+desktop.ini
+*.zip
+*.tar.gz
+_backup*/
+node_modules/
+
+# Kept on the owner's computer only: licensed fonts (open fonts are allowed below), CVs, very large video
+*.otf
+*.ttf
+*.woff
+*.woff2
+*.eot
+!FontAwesome.otf
+!fontawesome-webfont.*
+!Barlow-*
+!BodoniModa72pt-*
+!Fraunces144pt-*
+!WorkSans-*
+cv/
+riversedge-toll-brothers.mp4
