@@ -28,7 +28,7 @@ desktop.ini
 _backup*/
 node_modules/
 
-# Kept on the owner's computer only: licensed fonts (open fonts are allowed below), CVs, very large video
+# Local only: licensed fonts, CVs, large video
 *.otf
 *.ttf
 *.woff
